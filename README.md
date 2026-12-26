@@ -6,7 +6,7 @@ This repository documents a hands-on Security Operations Centre (SOC) lab built 
 
 The purpose of this project is to develop and demonstrate practical skills in Security Information and Event Management (SIEM), security monitoring, log analysis, detection engineering, threat hunting and incident investigation.
 
-The lab uses a virtualised environment running Ubuntu, Docker, Elasticsearch and Kibana, with Windows endpoint telemetry planned as a key data source.
+The lab uses a virtualized environment running Ubuntu, Docker, Elasticsearch and Kibana, with Windows endpoint telemetry planned as a key data source.
 
 ## Objectives
 
